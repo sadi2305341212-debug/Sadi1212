@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Information</title>
+  <link rel="stylesheet" href="join.html">
+</head>
+
+<body>
+  <from method="POST" action="insert.php">
+    <label>Full Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Age:</label><br>
+    <input type="number" name="age" required><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other <br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="text" name="phone" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Address:</label><br>
+    <textarea name="address" rows="3" cols="30"></textarea><br><br>
+
+    <label>Membership Type:</label><br>
+    <select name="membership">
+      <option value="Monthly">Monthly</option>
+      <option value="3 Months">3 Months</option>
+      <option value="6 Months">6 Months</option>
+      <option value="Yearly">Yearly</option>
+    </select><br><br>
+
+    <label>Preferred Time:</label><br>
+    <select name="time">
+      <option value="Morning">Morning</option>
+      <option value="Evening">Evening</option>
+    </select><br><br>
+
+    <button type="submit">Submit</button>
+
+  </from>
+</body>
+
+</html>
